@@ -23,6 +23,7 @@ public class BagBehaviour : MonoBehaviour
     private GameObject vinyl;
 
     private bool onSpawnArea = false;
+    private bool onVinyl = false;
 
     private bool isBaggedVinylWanted = false;
 
@@ -51,7 +52,7 @@ public class BagBehaviour : MonoBehaviour
     private void OnMouseDown()
     {
         isDragging = !isDragging;
-        if (!onBagDispenser && !onItemCounter && !onSpawnArea && !onCustomer)
+        if (!onBagDispenser && !onItemCounter && !onSpawnArea && !onCustomer && !onVinyl)
         {
             if(lastLocation != null)
             {
@@ -63,7 +64,7 @@ public class BagBehaviour : MonoBehaviour
                 Destroy(gameObject);
             }
         }
-        else if (onItemCounter)
+        else if (onItemCounter || onVinyl)
         {
             if(hasVinyl == false)
             {
@@ -153,6 +154,11 @@ public class BagBehaviour : MonoBehaviour
             CustomerBehaviour customerScript = other.GetComponent<CustomerBehaviour>();
             isBaggedVinylWanted = customerScript.isBaggedVinylWantedVinyl(vinyl);
         }
+
+        if (other.CompareTag("vinyl"))
+        {
+            onVinyl = true;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D other)
@@ -164,7 +170,6 @@ public class BagBehaviour : MonoBehaviour
 
         if (other.CompareTag("itemCounter"))
         {
-            itemCounter = null;
             onItemCounter = false;
         }
 
@@ -177,6 +182,11 @@ public class BagBehaviour : MonoBehaviour
         {
             onCustomer = false;
             isBaggedVinylWanted = false;
+        }
+
+        if (other.CompareTag("vinyl"))
+        {
+            onVinyl = false;
         }
     }
 

@@ -51,7 +51,6 @@ public class VinylBehaviour : MonoBehaviour
     void Update() {
         if (isBagged || bagOnVinyl && isDragging == false) return;
 
-
         if (isDragging)
         {
             transform.position = (Vector2)Camera.main.ScreenToWorldPoint(Input.mousePosition);
@@ -60,7 +59,7 @@ public class VinylBehaviour : MonoBehaviour
 
     private void OnMouseDown()
     {
-        if (isDragging == false && vinylController.isAVinylBeingDragged == false)
+        if (isDragging == false && vinylController.isAVinylBeingDragged == false && bagOnVinyl == false)
         {
             isDragging = true;
             vinylController.isAVinylBeingDragged = true;

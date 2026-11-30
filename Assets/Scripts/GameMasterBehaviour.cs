@@ -123,7 +123,6 @@ public class GameMasterBehaviour : MonoBehaviour
         bool isNotTime = true;
         while (isNotTime)
         {
-            print(time - timePassed);
             yield return new WaitForSeconds(1f);  
             float angle = ((float)timePassed + 1) / time * 360f;
             clockHand.transform.localRotation = Quaternion.Euler(0, 0, -angle);
