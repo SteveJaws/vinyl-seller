@@ -5243,9 +5243,9 @@ Camera:
   m_LensShift: {x: 0, y: 0}
   m_NormalizedViewPortRect:
     serializedVersion: 2
-    x: 0.1489954
+    x: 0
     y: 0
-    width: 0.7020092
+    width: 1
     height: 1
   near clip plane: 0.3
   far clip plane: 1000
@@ -9792,7 +9792,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &966916233
 RectTransform:
   m_ObjectHideFlags: 0
@@ -15199,19 +15199,19 @@ MonoBehaviour:
   quotaScreenButtonList:
   - day:
       quota: 50
-      time: 250
+      time: 50
       winBonus: 20
       loseAmount: -10
     button: {fileID: 197786585}
   - day:
       quota: 70
-      time: 200
+      time: 60
       winBonus: 40
       loseAmount: -30
     button: {fileID: 64810662}
   - day:
       quota: 100
-      time: 175
+      time: 75
       winBonus: 60
       loseAmount: -60
     button: {fileID: 619766457}
