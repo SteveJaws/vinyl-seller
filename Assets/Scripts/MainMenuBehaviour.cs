@@ -4,6 +4,7 @@ using UnityEngine;
 public class MainMenuBehaviour : MonoBehaviour
 {
     [SerializeField] private GameObject endDayScreen;
+    [SerializeField] private GameObject shopScreen;
     void Awake()
     {
         AutoloadUnity.mainMenu = gameObject;
@@ -23,5 +24,6 @@ public class MainMenuBehaviour : MonoBehaviour
     public void endDay(int earnedCash, int quota)
     {
         endDayScreen.GetComponent<EndDayScreenBehaviour>().endDay(earnedCash, quota);
+        shopScreen.SetActive(false);
     }
 }

@@ -8498,7 +8498,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -12.900024, y: 9.700012}
+  m_AnchoredPosition: {x: -12.900391, y: 9.700195}
   m_SizeDelta: {x: 6928.593, y: 1345.8301}
   m_Pivot: {x: 1, y: 0}
 --- !u!95 &808207073
@@ -8741,7 +8741,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 88.57007, y: -180.08002}
+  m_AnchoredPosition: {x: 88.57031, y: -180.08008}
   m_SizeDelta: {x: 2392.7, y: 1345.8301}
   m_Pivot: {x: 0, y: 1}
 --- !u!95 &816435162
@@ -9087,7 +9087,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -14.751709, y: -8.695801}
+  m_AnchoredPosition: {x: -14.751953, y: -8.6953125}
   m_SizeDelta: {x: 150, y: 47.5061}
   m_Pivot: {x: 1, y: 1}
 --- !u!1 &862442786
@@ -15086,6 +15086,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuBehaviour
   endDayScreen: {fileID: 1512209708}
+  shopScreen: {fileID: 1787307289}
 --- !u!1 &1512209708
 GameObject:
   m_ObjectHideFlags: 0
